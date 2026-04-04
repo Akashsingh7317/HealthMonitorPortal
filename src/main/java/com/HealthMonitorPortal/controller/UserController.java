@@ -35,8 +35,12 @@ public class UserController {
     }
 
     @PostMapping("/login")
-    public String login(@RequestParam String email, @RequestParam String password, HttpSession session) {
+    public String login(@RequestParam String email,
+                        @RequestParam String password,
+                        HttpSession session) {
+
         UserEntity user = userService.findByEmail(email);
+
         if (user != null && user.getPassword().equals(password)) {
             session.setAttribute("user", user);
             return "redirect:/index";

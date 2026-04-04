@@ -12,13 +12,13 @@ import java.util.List;
 public class HealthDataService {
 
     @Autowired
-    private HealthDataRepository healthDataRepository;
+    private HealthDataRepository repository;
 
     public HealthDataEntity saveHealthData(HealthDataEntity data) {
-        return healthDataRepository.save(data);
+        return repository.save(data);
     }
 
     public List<HealthDataEntity> getHealthDataForUser(UserEntity user) {
-        return healthDataRepository.findByUser(user);
+        return repository.findByUser(user);
     }
 }

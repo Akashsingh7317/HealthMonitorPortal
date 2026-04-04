@@ -35,6 +35,7 @@
         <div class="card p-4 shadow-sm">
             <h4 class="mb-3">Add Health Data</h4>
             <form th:action="@{/add-health-data}" method="post">
+
                 <div class="mb-3">
                     <label class="form-label">Metric</label>
                     <select class="form-select" name="healthMetric" required>
@@ -43,10 +44,15 @@
                         <option value="Sugar Level">Sugar Level</option>
                     </select>
                 </div>
+
                 <div class="mb-3">
                     <label class="form-label">Value</label>
-                    <input type="text" class="form-control" name="value" required />
+
+                    <!-- ✅ FIXED HERE -->
+                    <input type="text" class="form-control" name="dataValue" required />
+
                 </div>
+
                 <button type="submit" class="btn btn-primary w-100">Add Data</button>
             </form>
         </div>
