@@ -1,9 +1,0 @@
-com\HealthMonitorPortal\controller\UserController.class
-com\HealthMonitorPortal\entity\HealthDataEntity.class
-com\HealthMonitorPortal\repository\UserRepository.class
-com\HealthMonitorPortal\HealthMonitorPortalApplication.class
-com\HealthMonitorPortal\service\HealthDataService.class
-com\HealthMonitorPortal\repository\HealthDataRepository.class
-com\HealthMonitorPortal\entity\UserEntity.class
-com\HealthMonitorPortal\service\UserService.class
-com\HealthMonitorPortal\controller\HealthDataController.class
